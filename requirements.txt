@@ -1,0 +1,11 @@
+pandas
+numpy
+PyPDF2
+pdfplumber
+nltk
+scikit-learn
+plotly
+kaleido
+jupyter
+nbconvert
+ipykernel
